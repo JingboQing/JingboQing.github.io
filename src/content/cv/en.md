@@ -27,7 +27,7 @@ Analytical, numerical, and experimental work on the hydrodynamic effects of atta
 ## Books
 
 - **[Wave Load Identification: Theories and Applications for Offshore Structures](https://link.springer.com/book/10.1007/978-981-95-7836-8)**, Liu et al. Contributions to selected chapters and manuscript organisation.
-- **Ocean Engineering Wave Load Calculation and Identification**, Liu et al. Chinese-language monograph, ISBN 978-7-5767-2439-4. Contributions to selected chapters and manuscript organisation.
+- **Calculation and Identification of Wave Loads in Ocean Engineering**, Liu et al. Chinese-language monograph, ISBN 978-7-5767-2439-4. Contributions to selected chapters and manuscript organisation.
 
 ## Academic activities
 
